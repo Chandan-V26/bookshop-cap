@@ -1,0 +1,8 @@
+POST http://localhost:4004/odata/v4/catalog/submitOrder
+Content-Type: application/json
+Authorization: Basic alice:
+
+{
+  "book": 201,
+  "quantity": 2
+}
